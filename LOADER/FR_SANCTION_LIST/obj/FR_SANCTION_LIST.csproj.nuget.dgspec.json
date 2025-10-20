@@ -1,0 +1,85 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\загрузчики\\FR_SANCTION_LIST\\FR_SANCTION_LIST\\FR_SANCTION_LIST.csproj": {}
+  },
+  "projects": {
+    "D:\\загрузчики\\FR_SANCTION_LIST\\FR_SANCTION_LIST\\FR_SANCTION_LIST.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\загрузчики\\FR_SANCTION_LIST\\FR_SANCTION_LIST\\FR_SANCTION_LIST.csproj",
+        "projectName": "FR_SANCTION_LIST",
+        "projectPath": "D:\\загрузчики\\FR_SANCTION_LIST\\FR_SANCTION_LIST\\FR_SANCTION_LIST.csproj",
+        "packagesPath": "C:\\Users\\rydace\\.nuget\\packages\\",
+        "outputPath": "D:\\загрузчики\\FR_SANCTION_LIST\\FR_SANCTION_LIST\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\rydace\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "Bardock.Utils.Logger": {
+              "target": "Package",
+              "version": "[3.0.3, )"
+            },
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[6.0.1, )"
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "NLog": {
+              "target": "Package",
+              "version": "[5.0.1, )"
+            },
+            "Oracle.ManagedDataAccess.Core": {
+              "target": "Package",
+              "version": "[3.21.61, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.100\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,3 @@
+insert into AML_CLIENTS_KMF.DIRECTORY_LIST (ID, TABLE_NAME, DICT_DESCRIPTION, LAST_LOAD_DATE, DEFAULT_MIN_PERCENT, LAST_CHECK_DATE, DICT_TYPE, OWNER, LAST_REFRESH_DATE, IS_ACTIVE, SORT_ORDER, CHK_NAME_ID, DICT_KIND, LAST_LOADER_DATE)
+values (40, 'FR_SANC', 'Сводный санкционный перечень Французской Республики (ФР)', null, 90, null, 1, 'AML_CLIENTS_KMF', to_date('14-01-2024 19:34:37', 'dd-mm-yyyy hh24:mi:ss'), 1, 0, 0, 1, null);
+COMMIT;
